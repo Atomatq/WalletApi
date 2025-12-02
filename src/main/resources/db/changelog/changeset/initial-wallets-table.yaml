@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: initial-wallets-table
+      author: ILdar
+      changes:
+        - sql:
+            sql: |-
+              INSERT INTO public.wallets (id, balance) 
+              VALUES 
+              ('9e4ed1ab-f38f-43c6-98b0-f28f72c01ac8', '1000.00'),
+              ('08c03bb7-4290-4387-ba7e-34519c62d14c', '0.00'),
+              ('4327aa9a-7a12-4860-ae26-eceab668bbe9', '250.75');
